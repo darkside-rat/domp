@@ -1,13 +1,14 @@
 [package]
 name = "domp"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
 
 [dependencies]
-anyhow = "1.0.105"
-chrono = "0.4.45"
-clap = "4.6.10"
-features = "0.10.0"
+anyhow = "1"
+chrono = "0.4"
+clap = { version = "4", features = ["derive"] }
+futures = "0.3"
 indicatif = "0.18.6"
-reqwest = "0.13.5"
-serde = "1.0.229"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
