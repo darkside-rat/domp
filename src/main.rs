@@ -12,7 +12,8 @@ use serde::Deserialize;
 
 const RETRY_INTERVAL: Duration = Duration::from_secs(15);
 
-const BANNER: &str = r"·▄▄▄▄        • ▌ ▄ ·.  ▄▄▄·
+const BANNER: &str = r"
+·▄▄▄▄        • ▌ ▄ ·.  ▄▄▄·
 ██▪ ██ ▪     ·██ ▐███▪▐█ ▄█
 ▐█· ▐█▌ ▄█▀▄ ▐█ ▌▐▌▐█· ██▀·
 ██. ██ ▐█▌.▐▌██ ██▌▐█▌▐█▪·•
