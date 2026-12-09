@@ -4,7 +4,8 @@ use std::time::Duration;
 use anyhow::{Context, Result};
 use indicatif::{MultiProgress, ProgressBar, ProgressStyle};
 
-pub const BANNER: &str = r"·▄▄▄▄        • ▌ ▄ ·.  ▄▄▄·
+pub const BANNER: &str = r"
+·▄▄▄▄        • ▌ ▄ ·.  ▄▄▄·
 ██▪ ██ ▪     ·██ ▐███▪▐█ ▄█
 ▐█· ▐█▌ ▄█▀▄ ▐█ ▌▐▌▐█· ██▀·
 ██. ██ ▐█▌.▐▌██ ██▌▐█▌▐█▪·•
