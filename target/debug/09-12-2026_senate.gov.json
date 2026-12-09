@@ -1,0 +1,7238 @@
+{
+  "query": "senate.gov",
+  "generated_at": "2026-12-09T16:01:10.832108667+03:00",
+  "results": [
+    {
+      "host": "adfs.senate.gov",
+      "available": true,
+      "ips": [
+        "23.45.97.175"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "aging.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 301,
+      "server": null,
+      "location": "https://www.aging.senate.gov/"
+    },
+    {
+      "host": "aw.senate.gov",
+      "available": true,
+      "ips": [
+        "3.32.243.204",
+        "56.136.64.79"
+      ],
+      "scheme": "https",
+      "status": 302,
+      "server": null,
+      "location": "https://cn2864.awfed.com/AirWatch/default.aspx"
+    },
+    {
+      "host": "awd.senate.gov",
+      "available": true,
+      "ips": [
+        "3.32.243.204",
+        "56.136.64.79"
+      ],
+      "scheme": "https",
+      "status": 302,
+      "server": null,
+      "location": "https://cn2862.awfed.com/AirWatch/default.aspx"
+    },
+    {
+      "host": "brown.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 301,
+      "server": null,
+      "location": "https://www.brown.senate.gov/"
+    },
+    {
+      "host": "capitolevents.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 302,
+      "server": "gunicorn",
+      "location": "/home/"
+    },
+    {
+      "host": "childcarewaitlist.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 200,
+      "server": "gunicorn",
+      "location": null
+    },
+    {
+      "host": "cm2l.senate.gov",
+      "available": true,
+      "ips": [
+        "156.33.195.110"
+      ],
+      "scheme": "https",
+      "status": 200,
+      "server": "Microsoft-IIS/10.0",
+      "location": null
+    },
+    {
+      "host": "cm3l.senate.gov",
+      "available": true,
+      "ips": [
+        "156.33.195.153"
+      ],
+      "scheme": "https",
+      "status": 200,
+      "server": "Microsoft-IIS/10.0",
+      "location": null
+    },
+    {
+      "host": "conventions.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 503,
+      "server": "AkamaiNetStorage",
+      "location": null
+    },
+    {
+      "host": "credentials.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 200,
+      "server": "gunicorn",
+      "location": null
+    },
+    {
+      "host": "democrats.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 301,
+      "server": null,
+      "location": "https://www.democrats.senate.gov/"
+    },
+    {
+      "host": "dpc.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 301,
+      "server": null,
+      "location": "https://www.dpc.senate.gov/"
+    },
+    {
+      "host": "dpcc.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 301,
+      "server": null,
+      "location": "https://www.dpcc.senate.gov/"
+    },
+    {
+      "host": "ebbs.senate.gov",
+      "available": true,
+      "ips": [
+        "34.111.124.235"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "efd.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 302,
+      "server": "gunicorn",
+      "location": "/security/login/?next=/"
+    },
+    {
+      "host": "efdsearch.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "gillibrand.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 301,
+      "server": null,
+      "location": "https://www.gillibrand.senate.gov/"
+    },
+    {
+      "host": "go.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 200,
+      "server": "gunicorn",
+      "location": null
+    },
+    {
+      "host": "lfts.senate.gov",
+      "available": true,
+      "ips": [
+        "156.33.195.253"
+      ],
+      "scheme": "https",
+      "status": 200,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "outreach.senate.gov",
+      "available": true,
+      "ips": [
+        "208.95.153.33"
+      ],
+      "scheme": "https",
+      "status": 200,
+      "server": "Microsoft-IIS/10.0",
+      "location": null
+    },
+    {
+      "host": "photos.senate.gov",
+      "available": true,
+      "ips": [
+        "44.199.19.184",
+        "44.223.166.28",
+        "52.21.77.12"
+      ],
+      "scheme": "https",
+      "status": 200,
+      "server": "nginx",
+      "location": null
+    },
+    {
+      "host": "ppgvoting.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 503,
+      "server": "AkamaiNetStorage",
+      "location": null
+    },
+    {
+      "host": "republican.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 301,
+      "server": null,
+      "location": "https://www.republican.senate.gov/"
+    },
+    {
+      "host": "republicans.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.39",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 301,
+      "server": null,
+      "location": "https://www.republicans.senate.gov/"
+    },
+    {
+      "host": "rpc.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 301,
+      "server": null,
+      "location": "https://www.rpc.senate.gov/"
+    },
+    {
+      "host": "sara-lab.senate.gov",
+      "available": true,
+      "ips": [
+        "156.33.195.76"
+      ],
+      "scheme": "https",
+      "status": 200,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sara.senate.gov",
+      "available": true,
+      "ips": [
+        "156.33.195.45"
+      ],
+      "scheme": "https",
+      "status": 200,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "schumer.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 301,
+      "server": null,
+      "location": "https://www.schumer.senate.gov/"
+    },
+    {
+      "host": "senate.gov",
+      "available": true,
+      "ips": [
+        "23.45.239.58"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "sensslvpn.senate.gov",
+      "available": true,
+      "ips": [
+        "156.33.195.214"
+      ],
+      "scheme": "https",
+      "status": 200,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "senvpnen.senate.gov",
+      "available": true,
+      "ips": [
+        "156.33.195.5"
+      ],
+      "scheme": "https",
+      "status": 200,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "senvpnenlab.senate.gov",
+      "available": true,
+      "ips": [
+        "50.186.176.179"
+      ],
+      "scheme": "https",
+      "status": 200,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "shaheen.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.39",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 301,
+      "server": null,
+      "location": "https://www.shaheen.senate.gov/"
+    },
+    {
+      "host": "sid.senate.gov",
+      "available": true,
+      "ips": [
+        "156.33.195.5"
+      ],
+      "scheme": "https",
+      "status": 200,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "src.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.39",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 301,
+      "server": null,
+      "location": "https://www.src.senate.gov/"
+    },
+    {
+      "host": "whitehouse.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.39",
+        "23.209.72.40",
+        "2600:141b:1c00:25::1739:5a18",
+        "2600:141b:1c00:25::1739:5a1b"
+      ],
+      "scheme": "https",
+      "status": 301,
+      "server": null,
+      "location": "https://www.whitehouse.senate.gov/"
+    },
+    {
+      "host": "www.ag.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.8",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.aging.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.11",
+        "23.209.72.21",
+        "23.209.72.27",
+        "23.209.72.33",
+        "23.209.72.37",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.agriculture.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.11",
+        "23.209.72.21",
+        "23.209.72.27",
+        "23.209.72.33",
+        "23.209.72.37",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.appropriations.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.armed-services.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.baldwin.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.banking.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.barrasso.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.15",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.bennet.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.15",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.blumenthal.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.11",
+        "23.209.72.21",
+        "23.209.72.27",
+        "23.209.72.33",
+        "23.209.72.37",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.booker.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.boozman.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.brown.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.budget.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.5",
+        "23.209.72.15",
+        "23.209.72.18",
+        "23.209.72.29",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.cantwell.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.capito.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.11",
+        "23.209.72.21",
+        "23.209.72.27",
+        "23.209.72.33",
+        "23.209.72.37",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.cassidy.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.15",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.collins.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.commerce.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.11",
+        "23.209.72.21",
+        "23.209.72.27",
+        "23.209.72.33",
+        "23.209.72.37",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.coons.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.11",
+        "23.209.72.21",
+        "23.209.72.27",
+        "23.209.72.33",
+        "23.209.72.37",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.cornyn.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.15",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.cortezmasto.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.15",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.cotton.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.11",
+        "23.209.72.21",
+        "23.209.72.27",
+        "23.209.72.33",
+        "23.209.72.37",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.crapo.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.11",
+        "23.209.72.21",
+        "23.209.72.27",
+        "23.209.72.33",
+        "23.209.72.37",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.cruz.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.dailypress.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.15",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.daines.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.democrats.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.disclosure.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.11",
+        "23.209.72.21",
+        "23.209.72.27",
+        "23.209.72.33",
+        "23.209.72.37",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.dpc.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.dpcc.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.drugcaucus.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.15",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.dsoc.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.duckworth.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.durbin.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.energy.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.epw.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.ernst.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.11",
+        "23.209.72.21",
+        "23.209.72.27",
+        "23.209.72.33",
+        "23.209.72.37",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.ethics.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.finance.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.fischer.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.foreign.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.gillibrand.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.15",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.grassley.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.hassan.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.heinrich.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.help.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.hirono.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.hoeven.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.hsgac.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.15",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.hydesmith.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.inaugural.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.indian.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.intelligence.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.jec.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.judiciary.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.kaine.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.kennedy.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.king.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.klobuchar.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.lankford.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.15",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.lee.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.lgraham.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.markey.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.mcconnell.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.merkley.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.moran.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.murkowski.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.murphy.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.murray.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.paul.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.periodicalpress.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.peters.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.pressphotographers.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.radiotv.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.reed.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.republican.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.republicanleader.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.republicans.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.risch.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.ronjohnson.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.rounds.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.rpc.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.rules.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.sanders.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.sbc.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.schatz.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.schumer.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.scott.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.shaheen.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.slc.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.smith.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.src.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.sullivan.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.thune.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.34",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.tillis.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.vanhollen.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.veterans.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.warner.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.warren.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.whitehouse.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.wicker.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.27",
+        "23.209.72.33",
+        "2600:141b:1c00:25::1739:5a20",
+        "2600:141b:1c00:25::1739:5a2b"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "www.wyden.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.9",
+        "23.209.72.27",
+        "23.209.72.36",
+        "2600:141b:1c00:25::1739:5a16",
+        "2600:141b:1c00:25::1739:5a26"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.young.senate.gov",
+      "available": true,
+      "ips": [
+        "23.209.72.4",
+        "23.209.72.38",
+        "2600:141b:1c00:25::1739:5a15",
+        "2600:141b:1c00:25::1739:5a1c"
+      ],
+      "scheme": "https",
+      "status": 403,
+      "server": "AkamaiGHost",
+      "location": null
+    },
+    {
+      "host": "a-acano-conf.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-acano-webrtc.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.184.198"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-atd-tag02.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-cyb-mtp-dev.itsec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-eds-eus.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-eds-idmt.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-eds-oemc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-listserv1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-pam-ss1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-pam-ss1d.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-pam-ss2.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-ppmc1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-sdc2.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.92"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-sen-awd1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-sen-awd1d.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-sen-awd1l.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-sen-aws1d.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-sen-le1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-splunkesa.itsec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-splunkesb.itsec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-splunksha.itsec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-splunkshb.itsec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ess-splunkshc.itsec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-guest1-int.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-guest2-int.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-guest3-int.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-guest4-ext.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-guest5-ext.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-guest6-ext.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-photo-help.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-photo-pics.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ta-cucmpub-cucmms.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ta-cucmpub-ms.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ta-cucmpub.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ta-cucmsub.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ta-expresse1.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.184.196"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ta-vcsc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ta-vcsc6.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ta-vcse5.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "a-ta-vcse6.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.184.203"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "acano.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "acanolab-conf.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "acanolab-mmp.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "acanolab-webrtc.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.184.197"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "acanolab.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.184.197"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "acf-bsysfmis.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "acf-csysfmis.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "acf-dsysfmis.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "acf-f5.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "acf-ise-admin2.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "acf-ise-psn2.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "acf-webfmis.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "adfsd.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "adfsl.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "amend.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "assetmanager.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "assetmanagerdev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "assetmanagertest.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "aw1d.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.228"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "awl.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.11"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "boxer.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "bsys.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "bsysfmis.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "bugs.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "campusaccess.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "capfor.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "cas-lms.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "cas.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "casey.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "ccmc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "cforapi.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "change.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "clips.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "cluster1.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "cluster2.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "clusterout.vtc.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.145",
+        "156.33.195.212",
+        "156.33.195.235"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "cm2.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.232"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "cm2d.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.56"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "cm3.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.233"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "cm4.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.234"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "conductor3.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "conductor3adhoc.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "conductor4.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "conductor4adhoc.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "conference-2-standalonecluster423e3.movi.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "conference-4-standalonecluster423e3.movi.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "connect.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "conrad.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "conventionsadmin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "cost.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "crsreports.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "csys.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "csysfmis.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "cucmvcs.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "dal.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "daletweb.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "daletweb1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "daletweb2.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "demo.fmis.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "dev-accel01.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "dev.fmis.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "dialin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "dsysfmis.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "dutyadmin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "dx650secureprofile.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "dx70secureprofile.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "dx80secureprofile.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "dxsecureprofile.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "ecl.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "ecm.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "efdadmin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "efdkiosk.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "emergency.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "enews.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "ent-pcf-gm01.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "femobile.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "floor.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "franken.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "fy2012-im.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "galleryseating.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "garageparking.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "garageparkingdev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "gcm.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "gototraining.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "harkin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "heller.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "hilltop-01.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "hilltop-02.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "hilltop.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "icap.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "icapadmin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "icapapi.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.107"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "im-dev.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.198"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "im-dev.senate.gov-2017",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "im.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "im.senate.gov-2",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "im.senate.gov-2017",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "im.senate.gov-2017-2",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "im.senate.gov-2018",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "im.senate.gov.2014",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "int.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "ipas.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "jobs.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "join.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "joinlab.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.184.197"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "jsr.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "lab-remotesenasa.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "ldr.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "leahy.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "letters.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "levin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "lf-dev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "lf.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "lfe.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "lfea-dev.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.202"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "lfep-dev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "listserv.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "lync-lepool.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "media1failover.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "media1primary.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "media2failover.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "media2primary.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "meet-dev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "meet.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "member01dev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "member02dev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "member03dev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "member05dev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "movi.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.184.205"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "new-amend.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "newsletter.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "oamadmin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "oampublic.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "oar.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "oos.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "opm.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "otis.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-acano-conf.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-acano-webrtc.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.184.199"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-atd-tag02.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-css-amendcms2.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-eds-eus.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-eds-idmt.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-eds-oemc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-listserv1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-mcpp1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-pam-ss1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-pam-ss1d.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-pam-ss2.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-sdc1.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.130"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-sen-aw2d.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-sen-awd1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-sen-awd1d.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-sen-awd1l.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-sen-aws1d.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-sen-le1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-splunkesa.itsec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-splunkesb.itsec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-splunkmaster.itsec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-splunksha.itsec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-splunkshb.itsec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-splunkshc.itsec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ess-splunkwaf.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.23"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-guest1-int.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-guest2-int.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-guest3-int.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-guest4-ext.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-guest5-ext.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-guest6-ext.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-photo-pano.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.241"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-photo-share.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-photo-sync1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-photo-sync2.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-photo-test.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-posep-webfus1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ta-acanovm.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ta-cucmsub.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ta-expresse1.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.184.195"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ta-vcsc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ta-vcsc5.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "p-ta-vcse5.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.184.204"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "paaslab.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "pam.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "pam.senate.gov-1",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "pamdev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "pamdev18.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "pasweb.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "pcf-f5.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "pcf-ise-admin1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "pcf-ise-psn1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "perfapp.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "pexipproxyexternal.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "pexipproxyinternal.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "pf.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "photoshare.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "photosync.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.242"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "placementoffice.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "products-services.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "projecttracker.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "qatspsselfservice.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "quarantine.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "reacts.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.157.84"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "reacts2.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "reid.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "remotesenasa.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "rooms.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "saaitorders.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "saaitorders1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "saaitorders2.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "saaitordersdev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "schumerland.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sdc1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sddi.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "seating.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "seccc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "senatequarantine.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sf-dev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.ag.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.aging.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.akaka.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.alexander.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.appro.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.armed-services.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.ayotte.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.baldwin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.banking.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.barrasso.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.baucus.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.begich.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.bennelson.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.bennet.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.billnelson.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.bingaman.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.blumenthal.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.blunt.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.booker.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.boozman.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.boxer.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.brown.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.budget.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.burr.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.cantwell.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.capito.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.cardin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.carper.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.casey.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.cassidy.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.chambliss.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.chaplain.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.coats.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.coburn.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.cochran.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.collins.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.commerce.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.conrad.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.coons.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.cop.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.corker.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.cornyn.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.cortezmasto.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.cotton.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.crapo.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.cruz.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.daines.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.dem-floor.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.dem-sec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.demint.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.disbursing.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.donnelly.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.dpc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.dpcc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.drugcaucus.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.dsoc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.duckworth.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.durbin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.email.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.energy.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.ensign.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.enzi.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.epw.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.ernst.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.ethics.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.feinstein.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.finance-dem.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.finance-rep.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.finance.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.fischer.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.flake.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.foreign.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.franken.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.garnder.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.gillibrand.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.grassley.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.hagan.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.harkin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.harris.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.hassan.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.hatch.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.heinrich.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.heitkamp.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.heller.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.help.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.hirono.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.hoeven.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.hsgac.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.hutchison.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.hydesmith.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.indian.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.inhofe.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.inouye.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.isakson.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.itrd.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.jccic.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.jec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.johanns.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.johnson.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.jones.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.judiciary-dem.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.judiciary-rep.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.kaine.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.kennedy.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.kerry.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.king.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.kirk.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.klobuchar.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.kohl.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.kyl.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.landrieu.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.lankford.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.lautenberg.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.leahy.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.lee.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.legal.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.levin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.lgraham.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.lieberman.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.lugar.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.manchin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.markey.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.markudall.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.mccain.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.mccaskill.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.mcconnell.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.member01lab.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.member02dev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.member05dev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.member05lab.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.menendez.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.merkley.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.mikulski.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.moran.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.murkowski.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.murphy.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.murray.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.paul.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.perdue.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.peters.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.portman.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.pryor.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.reed.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.reid.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.rep-secretary.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.risch.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.roberts.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.rockefeller.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.ronjohnson.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.rounds.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.rpc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.rubio.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.rules.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.saa.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.sanders.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.sasse.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.sbc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.scc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.scce.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.schatz.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.schumer.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.scott.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.scottbrown.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.sdmc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.sec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.sessions.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.shaheen.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.shelby.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.slc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.smith.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.snowe.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.src.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.ssci.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.stabenow.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.strange.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.sullivan.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.tester.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.thune.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.tillis.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.tomudall.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.toomey.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.training.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.transition.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.vanhollen.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.vetaff.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.vitter.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.vp.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.warner.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.warren.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.webb.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.whitehouse.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.wicker.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.wyden.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sip.young.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "soprweb.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "soprweb2.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sos.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "splunk.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "splunkes.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "splunkmaster.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "spsselfservice.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "srs-hearings.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "ssaa.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "sso-test.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "stage.fmis.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "subscribe.senate.gov",
+      "available": false,
+      "ips": [
+        "204.12.23.143"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "tag.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "testphotos.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "tokenweb.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "transaactvm.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vcsc1.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vcsc1.vtcdev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vcsc2.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vcsc3.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vcsc4.vtc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vcse1.vtc.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.106"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vcse1.vtcdev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vcse2.vtc.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.235"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vcse3.vtc.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.145"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vcse4.vtc.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.212"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vcsemovi.movi.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.184.205"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "video.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vmclusterout.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vmvtccluster.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vtc.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.184.203"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vtccluster.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "vtcdev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "wafcollector.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.195.195"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "wc-dev.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "wc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "webfmis.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "webfusion.senate.gov",
+      "available": false,
+      "ips": [
+        "156.33.238.115"
+      ],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "webvpn.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.alexander.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.ayotte.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.billnelson.authoring.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.billnelson.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.blunt.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.boxer.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.burr.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.buster.authoring.testing.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.cardin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.carper.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.casey.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.coats.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.cochran.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.collins.authoring.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.conrad.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.cop.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.corker.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.cornyn.authoring.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.dailypress.authoring.testing.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.democrats.authoring.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.donnelly.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.drugcaucus.authoring.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.dsoc.authoring.testing.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.enzi.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.ernst.authoring.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.feinstein.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.flake.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.franken.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.gardner.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.grassley.authoring.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.harkin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.harris.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.hatch.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.heitkamp.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.heller.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.iee.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.inaugural.authoring.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.indian.authoring.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.inhofe.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.inouye.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.intelligence.authoring.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.isakson.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.jones.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.kerry.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.kirk.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.leahy.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.levin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.manchin.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.maps.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.mccain.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.mccaskill.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.menendez.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.mikulski.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.newsletter.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.oar.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.pensions.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.perdue.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.periodicalpress.authoring.testing.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.placementoffice.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.portman.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.reid.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.roberts.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.rubio.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.sasse.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.scott.authoring.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.scottbrown.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.seccc.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.sessions.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.shelby.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.soprweb.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.stabenow.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.strange.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.tester.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.tomudall.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.toomey.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "www.vitter.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "wwwiankford.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "x-cyb-splunkesc.itsec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "x-cyb-splunkesd.itsec.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "x-ess-paaslab-master1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "x-ess-splunkwaf1.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    },
+    {
+      "host": "x-ess-splunkwaf2.senate.gov",
+      "available": false,
+      "ips": [],
+      "scheme": null,
+      "status": null,
+      "server": null,
+      "location": null
+    }
+  ]
+}
