@@ -39,7 +39,7 @@ Pinging: staging.example.com
 You need a recent stable [Rust toolchain](https://rustup.rs).
 
 ```sh
-git clone <your-repo-url>
+git clone https://github.com/darksiderat/domp.git
 cd domp
 cargo build --release
 ```
